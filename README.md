@@ -1,5 +1,7 @@
 # Starry Pixel for T3 Code
 
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/yotam1001)
+
 [![Featured on Agent Skins](https://agentskins.app/badge/t3/starry-pixel.svg)](https://agentskins.app/skins/t3/starry-pixel)
 
 An animated, pixel-art night sky behind [T3 Code](https://t3.codes), painted in the spirit of
